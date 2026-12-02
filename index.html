@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Token 站 · 模型服务采购平台</title>
-  <meta name="description" content="地方政府发布模型额度，企业按业务需求采购，平台按实际调用计量、对账与核销。">
+  <meta name="description" content="地方政府发布模型额度，企业按业务需求采购，平台按实际调用计量并出账。">
   <link rel="icon" href="assets/brand.png">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=core2">
+  <script defer src="app.js?v=core2"></script>
 </head>
 <body>
 <div id="station">
@@ -20,12 +20,12 @@
   </aside>
   <div class="workspace">
     <header class="topbar">
-      <div class="role-switch" aria-label="切换工作区"><button data-role="gov">政府端</button><button data-role="user">企业端</button><button data-role="ops">平台运营</button></div>
+      <div class="role-switch" aria-label="切换工作区"><button data-role="gov">政府端</button><button data-role="user">企业端</button><button data-role="ops">平台计量</button></div>
       <div class="session-controls"><span class="cycle"><i class="icon" style="--icon:url('assets/calendar-days.svg')" aria-hidden="true"></i>2026 年 12 月</span><span class="divider"></span><label class="identity-picker"><span id="avatar"></span><select name="pair" aria-label="切换演示身份"></select></label></div>
     </header>
     <main id="page"></main>
     <footer>Token 站 <span>·</span> 模型、配额与金额均为演示数据</footer>
   </div>
-  <div id="toast" role="status" aria-live="polite"></div>
+
 </div>
 </body></html>
